@@ -4,8 +4,8 @@
 
 | | |
 |---|---|
-| Section | <A / B / C> |
-| Group ID | <e.g. Gp-A1> |
+| Section | <B> |
+| Group ID | <Gp-B14> |
 | Module | 01 (trace system call) |
 | Course | CS-333 Operating Systems, Fall 2026, BSCS-14 |
 | Instructor | Engr Taufique-ur-Rehman |
@@ -27,11 +27,11 @@ This project adds a per-process system call tracer to xv6-RISC-V, similar in spi
 | Item | Value |
 |---|---|
 | xv6 source | https://github.com/mit-pdos/xv6-riscv |
-| **xv6 commit ID** | `<paste output of: git log -1>` |
+| **xv6 commit ID** | `< 72f5159966e95b9a8f5b6d86bb015e18776bf430>` |
 | Host OS | Windows <10/11> with WSL2 |
-| Linux distribution | Ubuntu <run: lsb_release -a> |
+| Linux distribution | Ubuntu <26.04> |
 | RISC-V GCC | riscv64-linux-gnu-gcc 15.2.0 |
-| QEMU | <run: qemu-system-riscv64 --version> |
+| QEMU | <QEMU emulator version 10.2.1> |
 | Git | 2.53.0 |
 
 ## 3. Build and run
