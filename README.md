@@ -27,7 +27,7 @@ This project adds a per-process system call tracer to xv6-RISC-V, similar in spi
 | Item | Value |
 |---|---|
 | xv6 source | https://github.com/mit-pdos/xv6-riscv |
-| **xv6 commit ID** | `< 72f5159966e95b9a8f5b6d86bb015e18776bf430>` |
+| **xv6 commit ID** | ` fa2ddcb7ca87a77af579380a6eafd5aff163b44f` |
 | Host OS | Windows <10/11> with WSL2 |
 | Linux distribution | Ubuntu <26.04> |
 | RISC-V GCC | riscv64-linux-gnu-gcc 15.2.0 |
