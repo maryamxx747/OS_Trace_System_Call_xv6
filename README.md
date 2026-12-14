@@ -4,8 +4,8 @@
 
 | | |
 |---|---|
-| Section | <B> |
-| Group ID | <Gp-B14> |
+| Section | B |
+| Group ID | Gp-B14 |
 | Module | 01 (trace system call) |
 | Course | CS-333 Operating Systems, Fall 2026, BSCS-14 |
 | Instructor | Engr Taufique-ur-Rehman |
