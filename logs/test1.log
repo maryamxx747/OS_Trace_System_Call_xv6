@@ -1,0 +1,8 @@
+$ trace echo hi
+3: syscall trace -> 0
+3: syscall exec -> 2
+hi3: syscall write -> 2
+
+3: syscall write -> 1
+$ echo hi
+hi

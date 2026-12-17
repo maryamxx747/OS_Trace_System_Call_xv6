@@ -8,6 +8,17 @@
 #include "vm.h"
 
 uint64
+sys_trace(void)
+{
+  int enabled;
+  argint(0, &enabled);
+  if (enabled != 0 && enabled != 1)
+    return -1;
+  myproc()->traced = enabled;
+  return 0;
+}
+
+uint64
 sys_exit(void)
 {
   int n;

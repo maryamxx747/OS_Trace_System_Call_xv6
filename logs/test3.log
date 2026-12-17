@@ -1,0 +1,45 @@
+$ tracefail
+7: syscall trace -> 0
+7: syscall trace -> -1
+7: syscall getpid -> 7
+7: syscall trace -> -1
+7: syscall getpid -> 7
+enabled=0 trace(2) = -1
+enabled=0 trace(-1) = -1
+enabled=1 trace(2) = -1
+enabled=1 trace(-1) = -1
+$ trace cat nosuchfile
+8: syscall trace -> 0
+8: syscall exec -> 2
+8: syscall open -> -1
+c8: syscall write -> 1
+a8: syscall write -> 1
+t8: syscall write -> 1
+:8: syscall write -> 1
+ 8: syscall write -> 1
+c8: syscall write -> 1
+a8: syscall write -> 1
+n8: syscall write -> 1
+n8: syscall write -> 1
+o8: syscall write -> 1
+t8: syscall write -> 1
+ 8: syscall write -> 1
+o8: syscall write -> 1
+p8: syscall write -> 1
+e8: syscall write -> 1
+n8: syscall write -> 1
+ 8: syscall write -> 1
+n8: syscall write -> 1
+o8: syscall write -> 1
+s8: syscall write -> 1
+u8: syscall write -> 1
+c8: syscall write -> 1
+h8: syscall write -> 1
+f8: syscall write -> 1
+i8: syscall write -> 1
+l8: syscall write -> 1
+e8: syscall write -> 1
+
+8: syscall write -> 1
+$ trace
+usage: trace command [args...]

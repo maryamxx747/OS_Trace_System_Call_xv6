@@ -1,0 +1,7 @@
+$ tracetest
+5: syscall trace -> 0
+5: syscall fork -> 6
+6: syscall getpid -> 6
+5: syscall wait -> 6
+5: syscall getpid -> 5
+tracetest complete
